@@ -1,0 +1,50 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+.metadata
+**/doc/api/
+lib/generated_plugin_registrant.dart
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS/filesystem
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# Firebase/local tooling
+.firebaserc
+firebase-debug.log
+.firebase/
+/widgets/firebase_options.dart
+
+# Secrets/keys
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+lib/firebase_options.dart
+
+/android
+/ios
+/linux
+/macos
+/windows
